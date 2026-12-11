@@ -2,16 +2,6 @@
 
 Jogo de adivinhar palavras de 5 letras, no estilo do [Termo](https://term.ooo), escrito em Assembly para o **Processador ICMC**. Trabalho da disciplina **SSC0513 – Organização e Arquitetura de Computadores** (ICMC‑USP, Prof. Eduardo do Valle Simões).
 
-![Telas do jogo](imagens/telas_termo.png)
-
-## Integrantes
-
-| Nome | Nº USP |
-|------|--------|
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
-
 ## Vídeo de apresentação
 
 **Link:** _inserir aqui o link do YouTube ou do Google Drive_
@@ -63,8 +53,6 @@ gcc simple_simulator.c -O3 -o simple_simulator -lm
 ```
 
 No Windows, o mesmo código compila com MinGW (`gcc simple_simulator.c -O3 -o simple_simulator.exe -lm`) e deve ser rodado no Terminal do Windows 10/11, que entende as cores ANSI. Ctrl+C encerra o simulador; depois do `HALT`, `r` reinicia e `q` sai.
-
-![Termo rodando no Simple Simulator](imagens/simple_simulator_terminal.png)
 
 ## Como o jogo funciona
 
