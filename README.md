@@ -4,7 +4,7 @@ Jogo de adivinhar palavras de 5 letras, no estilo do [Termo](https://term.ooo), 
 
 ## Vídeo de apresentação
 
-**Link:** _inserir aqui o link do YouTube ou do Google Drive_
+**Link:** https://drive.google.com/file/d/12KZSTy0xQjYD88VOR6UozP2veQb5Hf7H/view?usp=sharing
 
 ## O que está neste repositório
 
